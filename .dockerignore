@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.github
+.env
+.env*.local
+*.tsbuildinfo
+npm-debug.log*
+Dockerfile
+.dockerignore
+README.md
+docs
+tests
+coverage

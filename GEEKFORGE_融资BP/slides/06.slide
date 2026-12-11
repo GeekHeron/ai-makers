@@ -1,0 +1,35 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>可核验的冷启动基线</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, justifyContent: 'space-between' }}>
+    <Box style={{ flexDirection: 'row', gap: 64, marginTop: 24 }}>
+      <Box>
+        <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#3B73F0', lineHeight: 1.1 }}>32</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 12 }}>篇已审核帖子</Text>
+      </Box>
+      <Box>
+        <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#3B73F0', lineHeight: 1.1 }}>36</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 12 }}>个 AI 工具</Text>
+      </Box>
+      <Box>
+        <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#3B73F0', lineHeight: 1.1 }}>1</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 12 }}>个 AI 产品</Text>
+      </Box>
+      <Box>
+        <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#8B5CF6', lineHeight: 1.1 }}>92</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 12 }}>项自动化测试通过</Text>
+      </Box>
+    </Box>
+    <Box style={{ borderTop: '1px solid #24304A', paddingTop: 32, marginBottom: 24 }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#F8FAFC', lineHeight: 1.4 }}>判断：有内容供给与质量门禁，工程可交付；用户规模、撮合与真实交易尚未验证。</Text>
+      <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 24, lineHeight: 1.5 }}>口径：公开接口另有 projects=1、opportunities=2、profiles=22；其中 20 个为测试账号，真实用户 2，不作为市场验证数据。</Text>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>数据来源：https://geekforge.space/api/v1/home（2026-11-30）/ 仓库 npm test（2026-11-30）</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>06 / 15</Text>
+  </Box>
+</Slide>

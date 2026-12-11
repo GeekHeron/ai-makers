@@ -1,0 +1,25 @@
+import type { NextRequest } from "next/server";
+import { requireAdmin } from "@/lib/api/admin-guard";
+import { apiError, apiSuccess, ERROR_CODES } from "@/lib/api/response";
+import { adminQuerySchema } from "@/lib/validations/admin";
+import { listReports } from "@/lib/data/admin";
+
+export const dynamic = "force-dynamic";
+
+export async function GET(request: NextRequest) {
+  const { ctx, error } = await requireAdmin();
+  if (error) return error;
+
+  const params = Object.fromEntries(request.nextUrl.searchParams.entries());
+  const parsed = adminQuerySchema.safeParse(params);
+  if (!parsed.success) {
+    return apiError(ERROR_CODES.VALIDATION_ERROR, parsed.error.issues[0]?.message ?? "参数校验失败", 400);
+  }
+
+  try {
+    const result = await listReports(ctx!.admin, parsed.data);
+    return apiSuccess(result, "获取成功");
+  } catch (err) {
+    return apiError(ERROR_CODES.INTERNAL_ERROR, err instanceof Error ? err.message : "查询失败", 500);
+  }
+}

@@ -1,0 +1,48 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>先把风险讲清楚，再谈增长</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, justifyContent: 'center', gap: 8 }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, paddingBottom: 12, borderBottom: '1px solid #24304A' }}>
+      <Text style={{ fontSize: 18, color: '#F59E0B', width: 470, lineHeight: 1.5 }}>生产迁移 0003–0011 未全量执行，数据护栏未全部生效</Text>
+      <svg width={24} height={16} viewBox='0 0 24 16'>
+        <path d='M2 8h18m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', flex: 1, lineHeight: 1.5 }}>30 天内执行并按文档 SQL 做权限与审核回退验证</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, paddingTop: 10, paddingBottom: 12, borderBottom: '1px solid #24304A' }}>
+      <Text style={{ fontSize: 18, color: '#F59E0B', width: 470, lineHeight: 1.5 }}>支付只有代码闭环与 Mock，没有真实资金流验证</Text>
+      <svg width={24} height={16} viewBox='0 0 24 16'>
+        <path d='M2 8h18m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', flex: 1, lineHeight: 1.5 }}>配置商户凭据，完成一笔真实小额支付与退款</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, paddingTop: 10, paddingBottom: 12, borderBottom: '1px solid #24304A' }}>
+      <Text style={{ fontSize: 18, color: '#F59E0B', width: 470, lineHeight: 1.5 }}>ICP / 公安备案、AI 合规与条款政策待落地</Text>
+      <svg width={24} height={16} viewBox='0 0 24 16'>
+        <path d='M2 8h18m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', flex: 1, lineHeight: 1.5 }}>启动备案与法律文本定稿，做 AI 合规评估</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, paddingTop: 10, paddingBottom: 12, borderBottom: '1px solid #24304A' }}>
+      <Text style={{ fontSize: 18, color: '#F59E0B', width: 470, lineHeight: 1.5 }}>AI 调用缺少硬配额，成本不可控</Text>
+      <svg width={24} height={16} viewBox='0 0 24 16'>
+        <path d='M2 8h18m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', flex: 1, lineHeight: 1.5 }}>加硬配额、用量告警与成本看板后再开放大规模调用</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, paddingTop: 10 }}>
+      <Text style={{ fontSize: 18, color: '#F59E0B', width: 470, lineHeight: 1.5 }}>真实用户 2、交易 0，增长与成交尚未验证</Text>
+      <svg width={24} height={16} viewBox='0 0 24 16'>
+        <path d='M2 8h18m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', flex: 1, lineHeight: 1.5 }}>种子项目、首批服务商与渠道合作补齐冷启动供给</Text>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>阻断项按真实状态披露，不以规划动作替代已完成的验证</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>14 / 15</Text>
+  </Box>
+</Slide>

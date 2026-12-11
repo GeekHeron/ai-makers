@@ -1,0 +1,53 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>一个社区，四层闭环</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, justifyContent: 'center' }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+      <Box style={{ width: 246, height: 250, background: '#121A2E', border: '1px solid #24304A', padding: 24, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#3B73F0' }}>01 / 信任层</Text>
+        <Box>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#F8FAFC' }}>内容</Text>
+          <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 12, lineHeight: 1.5 }}>帖子、评论与审核流建立身份与可信度</Text>
+        </Box>
+      </Box>
+      <svg width={24} height={24} viewBox='0 0 24 24'>
+        <path d='M4 12h14m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Box style={{ width: 246, height: 250, background: '#121A2E', border: '1px solid #24304A', padding: 24, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#3B73F0' }}>02 / 入口层</Text>
+        <Box>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#F8FAFC' }}>工具</Text>
+          <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 12, lineHeight: 1.5 }}>导航、评分与收藏形成高频访问入口</Text>
+        </Box>
+      </Box>
+      <svg width={24} height={24} viewBox='0 0 24 24'>
+        <path d='M4 12h14m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Box style={{ width: 246, height: 250, background: '#121A2E', border: '1px solid #24304A', padding: 24, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#3B73F0' }}>03 / 撮合层</Text>
+        <Box>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#F8FAFC' }}>项目与市场</Text>
+          <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 12, lineHeight: 1.5 }}>项目发布与合作申请连接供需双方</Text>
+        </Box>
+      </Box>
+      <svg width={24} height={24} viewBox='0 0 24 24'>
+        <path d='M4 12h14m-5-5 5 5-5 5' fill='none' stroke='#3B73F0' strokeWidth='2' />
+      </svg>
+      <Box style={{ width: 246, height: 250, background: '#121A2E', border: '1px solid #8B5CF6', padding: 24, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8B5CF6' }}>04 / 交易与智能</Text>
+        <Box>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#F8FAFC' }}>支付与 AI</Text>
+          <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 12, lineHeight: 1.5 }}>下单、退款、发票与会话把关系沉淀下来</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 40, textAlign: 'center' }}>四层在同一身份体系内闭环，不靠外链跳转；交易代码已就绪，真实资金流待验证</Text>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>结构化流程示意：内容 → 工具 → 撮合 → 交易与 AI</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>04 / 15</Text>
+  </Box>
+</Slide>

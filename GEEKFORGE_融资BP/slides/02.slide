@@ -1,0 +1,47 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>一句话说清 GEEKFORGE</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, flexDirection: 'row', gap: 48 }}>
+    <Box style={{ width: 460, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#F8FAFC', lineHeight: 1.25 }}>把 AI 工具、创业者、项目与交易放进一个可审计的社区</Text>
+      <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 28, lineHeight: 1.5 }}>不是工具导航站，而是从内容到成交的基础设施</Text>
+    </Box>
+    <Box style={{ flex: 1, justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', gap: 18, alignItems: 'flex-start', paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#3B73F0', width: 44 }}>01</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>八大模块已交付</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>账户、社区、工具、产品、项目、市场、AI 助手、管理后台</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 18, alignItems: 'flex-start', paddingTop: 18, paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#3B73F0', width: 44 }}>02</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>可信护栏写进代码</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>行级安全、计数权限回收、审核状态守卫、密钥服务端隔离</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 18, alignItems: 'flex-start', paddingTop: 18, paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#3B73F0', width: 44 }}>03</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>92 项自动化测试通过</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>2026-11-30 仓库 npm test 实测，13 个测试文件全部通过</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 18, alignItems: 'flex-start', paddingTop: 18 }}>
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#3B73F0', width: 44 }}>04</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>站点已上线可访问</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>geekforge.space，HTTPS 已启用，Next.js 15 + Supabase</Text>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>数据来源：geekforge.space 公开接口 / 仓库 npm test（2026-11-30）</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>02 / 15</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,57 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>可信数据，是社区交易的前提</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, flexDirection: 'row', gap: 48, alignItems: 'center' }}>
+    <Box style={{ width: 500, height: 420, background: '#121A2E', border: '1px solid #24304A', padding: 28, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#94A3B8' }}>请求路径与权限边界</Text>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Box style={{ width: 180, height: 56, border: '1px solid #3B73F0', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>浏览器 / 客户端</Text>
+        </Box>
+        <svg width={28} height={20} viewBox='0 0 28 20'>
+          <path d='M2 10h22m-6-6 6 6-6 6' fill='none' stroke='#3B73F0' strokeWidth='2' />
+        </svg>
+        <Box style={{ width: 180, height: 56, border: '1px solid #3B73F0', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>统一 API 层</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Box style={{ width: 180, height: 56, border: '1px solid #8B5CF6', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>RLS + 审计守卫</Text>
+        </Box>
+        <svg width={28} height={20} viewBox='0 0 28 20'>
+          <path d='M2 10h22m-6-6 6 6-6 6' fill='none' stroke='#8B5CF6' strokeWidth='2' />
+        </svg>
+        <Box style={{ width: 180, height: 56, border: '1px solid #3B73F0', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>Supabase 数据层</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 16, color: '#94A3B8', lineHeight: 1.5 }}>敏感写操作经服务端执行，service_role 密钥不进浏览器；所有关键动作写入审计日志。</Text>
+    </Box>
+    <Box style={{ flex: 1, justifyContent: 'center' }}>
+      <Box style={{ paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>01　行级安全覆盖核心表</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>按 user_id 隔离内容、会话、订单与通知</Text>
+      </Box>
+      <Box style={{ paddingTop: 18, paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>02　计数函数权限回收</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>防止通过 RPC 篡改首页公开计数</Text>
+      </Box>
+      <Box style={{ paddingTop: 18, paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>03　审核状态守卫</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>编辑后内容回到待审，区分普通用户与服务角色</Text>
+      </Box>
+      <Box style={{ paddingTop: 18 }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>04　审计与通知闭环</Text>
+        <Text style={{ fontSize: 18, color: '#F59E0B', marginTop: 8, lineHeight: 1.5 }}>迁移 0003–0011 生产尚未全量执行，护栏未全部生效</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>架构示意基于仓库实现；生产生效状态以迁移执行结果为准</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>07 / 15</Text>
+  </Box>
+</Slide>

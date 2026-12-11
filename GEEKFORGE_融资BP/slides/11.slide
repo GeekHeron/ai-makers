@@ -1,0 +1,32 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>已完成 MVP，下一步是交易与合规</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, position: 'relative' }}>
+    <Box style={{ position: 'absolute', top: 242, left: 40, width: 1080, height: 1, background: '#24304A' }} />
+    <Box style={{ position: 'absolute', top: 232, left: 176, width: 21, height: 21, borderRadius: 11, background: '#34D399' }} />
+    <Box style={{ position: 'absolute', top: 232, left: 570, width: 21, height: 21, borderRadius: 11, background: '#F59E0B' }} />
+    <Box style={{ position: 'absolute', top: 232, left: 966, width: 21, height: 21, borderRadius: 11, background: '#8B5CF6' }} />
+    <Box style={{ position: 'absolute', top: 30, left: 40, width: 300 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#34D399' }}>已完成 · MVP 1–9</Text>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 12, lineHeight: 1.5 }}>八大模块上线，域名与 HTTPS 可用</Text>
+      <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>支付渠道代码就绪，92 项测试通过</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 286, left: 440, width: 320 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F59E0B' }}>进行中 · 闭环与合规</Text>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 12, lineHeight: 1.5 }}>0003–0011 迁移执行与核验</Text>
+      <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>商户凭据配置、ICP 与公安备案</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: 30, left: 830, width: 290 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#8B5CF6' }}>规划 · 增长与数据</Text>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 12, lineHeight: 1.5 }}>撮合 IM、AI 硬配额与成本看板</Text>
+      <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>数据运营与可复述的增长口径</Text>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>状态说明：绿色已验证 / 橙色进行中 / 紫色规划，不把规划节点画成已完成</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>11 / 15</Text>
+  </Box>
+</Slide>

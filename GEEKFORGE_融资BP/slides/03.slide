@@ -1,0 +1,36 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>AI 创业不是缺工具，而是缺可信闭环</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, flexDirection: 'row', gap: 48, alignItems: 'center' }}>
+    <Box style={{ width: 430 }}>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#F8FAFC', lineHeight: 1.25 }}>工具很多，可信的交易在哪里？</Text>
+      <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 32, lineHeight: 1.5 }}>AI 创业生态的四个断点，都发生在「信任」与「成交」之间</Text>
+      <Text style={{ fontSize: 18, color: '#8B5CF6', marginTop: 20, lineHeight: 1.5 }}>先把身份与内容做实，再谈撮合与交易</Text>
+    </Box>
+    <Box style={{ flex: 1, justifyContent: 'center' }}>
+      <Box style={{ paddingBottom: 20, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>01　信息分散</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 10, lineHeight: 1.5 }}>工具、文章、项目与服务商散落各处，没有统一入口与可比较的信息</Text>
+      </Box>
+      <Box style={{ paddingTop: 20, paddingBottom: 20, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>02　身份与内容不可信</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 10, lineHeight: 1.5 }}>身份无认证、内容无审核，合作前无法判断对方是否可信</Text>
+      </Box>
+      <Box style={{ paddingTop: 20, paddingBottom: 20, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>03　供需只能靠群聊与邮件撮合</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 10, lineHeight: 1.5 }}>线索不可追踪、状态不可审计，成交过程依赖人工记忆</Text>
+      </Box>
+      <Box style={{ paddingTop: 20 }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>04　AI 工具用完即走</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 10, lineHeight: 1.5 }}>工具无法沉淀为项目、订单与复购，流量留不在生态里</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>来源：创始团队企业 AI 落地观察与产品实践，非第三方调研数据</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>03 / 15</Text>
+  </Box>
+</Slide>

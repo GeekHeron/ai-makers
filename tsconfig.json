@@ -1,0 +1,61 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".next-build/types/**/*.ts",
+    ".next-follow-final/types/**/*.ts",
+    ".next-home-final/types/**/*.ts",
+    ".next-layout-build/types/**/*.ts",
+    ".next-layout-final/types/**/*.ts",
+    ".next-legal-final/types/**/*.ts",
+    ".next-lighthouse-final/types/**/*.ts",
+    ".next-matching-final/types/**/*.ts",
+    ".next-privacy-final/types/**/*.ts",
+    ".next-privacy-legal-final/types/**/*.ts",
+    ".next-products-final/types/**/*.ts",
+    ".next-products-final2/types/**/*.ts",
+    ".next-push-20261127/types/**/*.ts",
+    ".next-push-final-20261127/types/**/*.ts",
+    ".next-rollback-final/types/**/*.ts",
+    ".next-seo-brand-final/types/**/*.ts",
+    ".next-tools-final/types/**/*.ts",
+    ".next-tools-final2/types/**/*.ts",
+    ".next-user-final/types/**/*.ts",
+    ".next/types/**/*.ts",
+    "next-env.d.ts",
+    ".next-push-final2-20261127/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

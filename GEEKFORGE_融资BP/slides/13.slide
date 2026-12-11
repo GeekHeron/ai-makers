@@ -1,0 +1,41 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>团队信息待补充，治理机制已就位</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, flexDirection: 'row', gap: 48, alignItems: 'center' }}>
+    <Box style={{ width: 420, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F59E0B' }}>待补充的团队信息</Text>
+      <Box style={{ marginTop: 24, gap: 16 }}>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.5 }}>· 创始团队姓名与履历</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.5 }}>· 股权结构与核心岗位分工</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.5 }}>· 运营与商务角色配置</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.5 }}>· 本轮融资主体与联系人信息</Text>
+      </Box>
+      <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 28, lineHeight: 1.5 }}>公开资料仅显示开发者品牌 GEEKHERON；不虚构成员与履历</Text>
+    </Box>
+    <Box style={{ flex: 1, justifyContent: 'center' }}>
+      <Box style={{ paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>01　角色权限分层</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>普通用户 / 版主 / 管理员，敏感操作服务端校验</Text>
+      </Box>
+      <Box style={{ paddingTop: 18, paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>02　审计与可追溯</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>关键动作写入审计日志，通知与状态变更可回溯</Text>
+      </Box>
+      <Box style={{ paddingTop: 18, paddingBottom: 18, borderBottom: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>03　举报与封禁</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>举报处理与用户封禁已在管理后台实现</Text>
+      </Box>
+      <Box style={{ paddingTop: 18 }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>04　密钥与数据隔离</Text>
+        <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>service_role 不进浏览器，AI 会话按 user_id 隔离</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>治理机制来自已交付代码；生产生效依赖迁移执行与运营制度落地</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>13 / 15</Text>
+  </Box>
+</Slide>

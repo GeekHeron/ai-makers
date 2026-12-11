@@ -1,0 +1,48 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>从内容供给到交易转化</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, justifyContent: 'center' }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 20 }}>
+      <Box style={{ width: 230, height: 200, background: '#121A2E', border: '1px solid #24304A', padding: 20, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#3B73F0' }}>01 / 获取</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>内容导入</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>SEO 与深度文章导入</Text>
+          <Text style={{ fontSize: 14, color: '#34D399', marginTop: 12 }}>已启动</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 260, height: 224, background: '#121A2E', border: '1px solid #24304A', padding: 20, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#3B73F0' }}>02 / 激活</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>首次贡献</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>邀请机制与工具 / 项目提交</Text>
+          <Text style={{ fontSize: 14, color: '#F59E0B', marginTop: 12 }}>规划</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 290, height: 248, background: '#121A2E', border: '1px solid #24304A', padding: 20, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8B5CF6' }}>03 / 信任</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>审核与认证</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>审核门禁、身份认证与评价</Text>
+          <Text style={{ fontSize: 14, color: '#34D399', marginTop: 12 }}>部分已上线</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 320, height: 272, background: '#121A2E', border: '1px solid #8B5CF6', padding: 20, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8B5CF6' }}>04 / 成交</Text>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>线索与交易</Text>
+          <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 8, lineHeight: 1.5 }}>合作申请、下单与交易激励</Text>
+          <Text style={{ fontSize: 14, color: '#F59E0B', marginTop: 12 }}>规划</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 36, textAlign: 'center' }}>不造用户、不造交易、不造评价；所有增长指标按真实口径统计</Text>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>阶段宽度代表投入优先级递进，不代表已实现的转化数据</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>10 / 15</Text>
+  </Box>
+</Slide>

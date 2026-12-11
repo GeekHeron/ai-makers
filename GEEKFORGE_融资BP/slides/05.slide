@@ -1,0 +1,43 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>八大模块已交付，不是静态原型</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, justifyContent: 'center', gap: 16 }}>
+    <Box style={{ height: 140, flexDirection: 'row', background: '#121A2E', border: '1px solid #24304A' }}>
+      <Box style={{ width: 190, padding: 20, justifyContent: 'center', borderRight: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#3B73F0' }}>信任层</Text>
+        <Text style={{ fontSize: 14, color: '#94A3B8', marginTop: 8 }}>已上线</Text>
+      </Box>
+      <Box style={{ flex: 1, padding: 20, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.6 }}>账户与登录　/　个人主页与关注　/　社区帖子与评论</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.6, marginTop: 8 }}>审核状态流转　/　通知中心　/　审计日志</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 140, flexDirection: 'row', background: '#121A2E', border: '1px solid #24304A' }}>
+      <Box style={{ width: 190, padding: 20, justifyContent: 'center', borderRight: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#3B73F0' }}>交易层</Text>
+        <Text style={{ fontSize: 14, color: '#34D399', marginTop: 8 }}>模块上线 · 支付待验证</Text>
+      </Box>
+      <Box style={{ flex: 1, padding: 20, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.6 }}>AI 工具导航　/　AI 产品发布　/　创业项目　/　商业市场</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.6, marginTop: 8 }}>服务详情页扫码下单与订单 / 退款 / 发票记录（代码就绪）</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 140, flexDirection: 'row', background: '#121A2E', border: '1px solid #24304A' }}>
+      <Box style={{ width: 190, padding: 20, justifyContent: 'center', borderRight: '1px solid #24304A' }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#3B73F0' }}>智能与治理</Text>
+        <Text style={{ fontSize: 14, color: '#F59E0B', marginTop: 8 }}>配额待补</Text>
+      </Box>
+      <Box style={{ flex: 1, padding: 20, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.6 }}>AI 助手：SSE 流式输出、会话隔离、密钥仅存服务端</Text>
+        <Text style={{ fontSize: 18, color: '#F8FAFC', lineHeight: 1.6, marginTop: 8 }}>管理后台：六类内容审核、角色与封禁、举报处理、订单对账</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>状态口径：绿色为已验证，橙色为待补能力；支付代码完成不等于真实资金流验证</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>05 / 15</Text>
+  </Box>
+</Slide>

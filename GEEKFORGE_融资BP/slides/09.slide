@@ -1,0 +1,39 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>不抢单一入口，做可成交的创业生态</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, justifyContent: 'center' }}>
+    <Table
+      style={{ width: '100%', height: 360 }}
+      defaultTextStyle={{ fontSize: 16, textAlign: 'left', color: '#F8FAFC' }}
+      defaultCellStyle={{
+        border: {
+          left: { width: 1, color: '#24304A' },
+          right: { width: 1, color: '#24304A' },
+          top: { width: 1, color: '#24304A' },
+          bottom: { width: 1, color: '#24304A' },
+        },
+      }}
+      cells={[
+        [
+          { text: '对比轴', textStyle: { bold: true, color: '#94A3B8' }, cellStyle: { background: { color: '#121A2E' } } },
+          { text: '内容社区', textStyle: { bold: true, color: '#94A3B8' }, cellStyle: { background: { color: '#121A2E' } } },
+          { text: '工具导航', textStyle: { bold: true, color: '#94A3B8' }, cellStyle: { background: { color: '#121A2E' } } },
+          { text: '接单平台', textStyle: { bold: true, color: '#94A3B8' }, cellStyle: { background: { color: '#121A2E' } } },
+          { text: 'GEEKFORGE', textStyle: { bold: true, color: '#F8FAFC' }, cellStyle: { background: { color: '#1B2A50' } } },
+        ],
+        ['交易闭环', '站外跳转为主', '不提供', '平台外沟通结算', { text: '站内下单·退款·发票（代码就绪）', textStyle: { color: '#3B73F0', bold: true }, cellStyle: { background: { color: '#121A2E' } } }],
+        ['信任与审计', '审核机制参差', '评分与收藏', '依赖平台规则', { text: '身份·审核·审计同体系', textStyle: { color: '#3B73F0' }, cellStyle: { background: { color: '#121A2E' } } }],
+        ['AI 内建', '少见', '多为介绍内容', '少有', { text: '会话隔离助手已上线', textStyle: { color: '#3B73F0' }, cellStyle: { background: { color: '#121A2E' } } }],
+        ['本地支付', '不统一', '不提供', '多依赖私下转账', { text: '微信·支付宝适配器已实现', textStyle: { color: '#3B73F0' }, cellStyle: { background: { color: '#121A2E' } } }],
+      ]}
+    />
+    <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 20, lineHeight: 1.5 }}>市场规模数据待补充第三方来源；以上按产品形态与已交付能力对比，非市占率比较</Text>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>对比对象为品类而非具体公司，避免无出处的竞品数据</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>09 / 15</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,58 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>融资用于把闭环跑通，而非堆功能</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, flexDirection: 'row', gap: 56, alignItems: 'center' }}>
+    <Box style={{ width: 400, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#3B73F0', lineHeight: 1.1 }}>100 万</Text>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC', marginTop: 20, lineHeight: 1.4 }}>种子轮 · 投前估值 1000 万</Text>
+      <Text style={{ fontSize: 18, color: '#F59E0B', marginTop: 16, lineHeight: 1.5 }}>投前口径 · 本轮稀释约 9.09%</Text>
+      <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 20, lineHeight: 1.5 }}>资金目标：完成生产迁移核验、真实资金流验证与首批交易闭环</Text>
+    </Box>
+    <Box style={{ flex: 1, justifyContent: 'center', gap: 22 }}>
+      <Box>
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 10 }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>产品与安全</Text>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#3B73F0' }}>35%</Text>
+        </Box>
+        <Box style={{ height: 16, background: '#121A2E' }}>
+          <Box style={{ width: 320, height: 16, background: '#3B73F0' }} />
+        </Box>
+      </Box>
+      <Box>
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 10 }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>冷启动供给与获客</Text>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#3B73F0' }}>30%</Text>
+        </Box>
+        <Box style={{ height: 16, background: '#121A2E' }}>
+          <Box style={{ width: 274, height: 16, background: '#3B73F0' }} />
+        </Box>
+      </Box>
+      <Box>
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 10 }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>合规与运营</Text>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#8B5CF6' }}>20%</Text>
+        </Box>
+        <Box style={{ height: 16, background: '#121A2E' }}>
+          <Box style={{ width: 183, height: 16, background: '#8B5CF6' }} />
+        </Box>
+      </Box>
+      <Box>
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 10 }}>
+          <Text style={{ fontSize: 18, color: '#F8FAFC' }}>储备与应急</Text>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#8B5CF6' }}>15%</Text>
+        </Box>
+        <Box style={{ height: 16, background: '#121A2E' }}>
+          <Box style={{ width: 137, height: 16, background: '#8B5CF6' }} />
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 14, color: '#94A3B8', marginTop: 6 }}>比例为规划假设，需随实际融资额与合规成本调整</Text>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>资金用途对应 90 天计划：可信底座 → 交易闭环 → 冷启动增长</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>12 / 15</Text>
+  </Box>
+</Slide>

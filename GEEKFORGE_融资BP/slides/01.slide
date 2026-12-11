@@ -1,0 +1,18 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', position: 'relative', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Image src="assets/cover_bg.png" style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '720px', objectFit: 'cover' }} />
+  <Image src="assets/logo_transparent.png" style={{ position: 'absolute', top: 44, right: 60, width: 96, height: 65, objectFit: 'contain' }} />
+  <Box style={{ position: 'relative', zIndex: 1, height: '100%', flexDirection: 'column', justifyContent: 'space-between' }}>
+    <Box style={{ marginTop: 120 }}>
+      <Text style={{ fontSize: 60, fontWeight: 'bold', color: '#F8FAFC', lineHeight: 1.15, letterSpacing: 2 }}>GEEKFORGE</Text>
+      <Text style={{ fontSize: 60, fontWeight: 'bold', color: '#F8FAFC', lineHeight: 1.15, letterSpacing: 4 }}>融资计划</Text>
+      <Box style={{ height: 1, width: 120, background: '#3B73F0', marginTop: 28 }} />
+      <Text style={{ fontSize: 22, color: '#94A3B8', marginTop: 24, lineHeight: 1.5 }}>面向中国市场的 AI 创业生态社区</Text>
+      <Text style={{ fontSize: 18, color: '#F8FAFC', marginTop: 16, lineHeight: 1.5 }}>把 AI 工具、创业者、项目与交易放进一个可审计的社区</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: 10, marginBottom: 10 }}>
+      <Text style={{ fontSize: 16, color: '#F8FAFC' }}>站点：geekforge.space</Text>
+      <Text style={{ fontSize: 16, color: '#F8FAFC' }}>日期：2026 年 11 月</Text>
+      <Text style={{ fontSize: 16, color: '#94A3B8' }}>种子轮 · 融资 100 万人民币 · 投前估值 1000 万（汇报团队待补充）</Text>
+    </Box>
+  </Box>
+</Slide>

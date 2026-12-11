@@ -1,0 +1,42 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#0B1020', fontFamily: 'Microsoft YaHei, Arial' }}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 50 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F8FAFC' }}>变现路径：先抽佣，再增值</Text>
+    <Image src="assets/logo_transparent.png" style={{ width: 64, height: 44, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ height: 1, background: '#24304A', marginTop: 16 }} />
+  <Box style={{ height: 484, marginTop: 23, flexDirection: 'row', gap: 56, alignItems: 'center' }}>
+    <Box style={{ width: 400, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#3B73F0', lineHeight: 1.1 }}>5%</Text>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC', marginTop: 20, lineHeight: 1.4 }}>服务交易平台服务费</Text>
+      <Text style={{ fontSize: 16, color: '#94A3B8', marginTop: 12, lineHeight: 1.5 }}>PLATFORM_FEE_BPS = 500，已写入代码；订单记录平台服务费与卖家应收</Text>
+      <Text style={{ fontSize: 18, color: '#F59E0B', marginTop: 24, lineHeight: 1.5 }}>当前无真实交易收入，支付未完成真实资金流验证</Text>
+    </Box>
+    <Box style={{ flex: 1, justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', paddingBottom: 22, borderBottom: '1px solid #24304A' }}>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>01　服务交易抽佣</Text>
+          <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 10, lineHeight: 1.5 }}>微信 / 支付宝扫码下单，订单、退款、发票同一身份体系</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#34D399' }}>代码已实现</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', paddingTop: 22, paddingBottom: 22, borderBottom: '1px solid #24304A' }}>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>02　工具与产品付费曝光</Text>
+          <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 10, lineHeight: 1.5 }}>列表与详情页的推荐位，按曝光或点击计费</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#F59E0B' }}>规划</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', paddingTop: 22 }}>
+        <Box>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#F8FAFC' }}>03　AI 配额与认证会员</Text>
+          <Text style={{ fontSize: 18, color: '#94A3B8', marginTop: 10, lineHeight: 1.5 }}>按用量售卖 AI 助手额度，叠加身份认证与会员权益</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#F59E0B' }}>规划</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', height: 18, marginTop: 8 }}>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>不编造 ARPU / GMV；费率来自代码配置，其余收入线均标注规划状态</Text>
+    <Text style={{ fontSize: 14, color: '#94A3B8' }}>08 / 15</Text>
+  </Box>
+</Slide>
